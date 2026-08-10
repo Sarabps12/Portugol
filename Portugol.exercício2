@@ -1,0 +1,17 @@
+programa {
+  funcao inicio() {
+    cadeia nome
+    cadeia idade
+    cadeia cidade
+    cadeia hobby
+ 
+    escreva("Qual é o seu nome?: ")
+    leia(nome)
+    escreva("Qual é a sua idade?: ")
+    leia(idade)
+    escreva("Onde você mora?: ")
+    leia(cidade)
+    escreva("Qual é o seu hobby?: ")
+    leia(hobby)
+  }
+}
