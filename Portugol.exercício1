@@ -1,0 +1,6 @@
+programa {
+  funcao inicio() {
+     escreva("Olá! Meu nome é Sara.", "\n")
+  escreva("eu tenho 16 anos.", "\n")
+  escreva("Moro em Ribeirão Preto.", "\n")
+  escreva("Eu gosto de ler, agora estou quase terminando de ler Lupin contra Herlock Sholmes", "\n")
