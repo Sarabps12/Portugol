@@ -1,0 +1,14 @@
+programa {
+  funcao inicio() {
+    real peso, altura, imc
+    escreva("Digite seu peso em quilogramas: ")
+    leia(peso)
+
+    escreva("Digite sua altura em metros: ")
+    leia(altura)
+
+    imc = peso / (altura * altura)
+
+    escreva("IMC: ", imc)
+  }
+}
