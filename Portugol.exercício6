@@ -14,7 +14,7 @@ programa {
     }
     senao se (media <= 5)
     {
-      escreva("Situação:")
+      escreva("Situação: Reprovado")
     }
   }
 }
